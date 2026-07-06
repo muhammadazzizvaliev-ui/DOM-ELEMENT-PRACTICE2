@@ -1,0 +1,821 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+
+.myH2 {
+  display: flex;
+  justify-content: center;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: white;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #1e90ff;
+}
+
+.nav {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #1f2937;
+  font-size: 16px;
+}
+
+.nav a:hover {
+  color: #1e90ff;
+}
+
+/* NomadTravels  end */
+
+
+
+.hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(content/uzbekistan-banner.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 70vh;
+  place-items: center;
+  text-align: center;
+  color: white;
+  padding: 4rem 1rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.hero h2 {
+  font-size: 41px;
+  color: white;
+}
+
+.hero p {
+  font-size: 19px;
+  color: white;
+}
+
+.hero a {
+  color: white;
+  font-size: 16px;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.buttne {
+  display: flex;
+  gap: 80px;
+}
+
+.buttne-yes {
+  background-color: #1e90ff;
+
+}
+
+.buttne-none:hover {
+  background-color: #1e90ff;
+
+}
+
+.Destinations h3 {
+  display: flex;
+  justify-content: left;
+  margin-top: 30px;
+  margin-left: 165px;
+  font-size: 24px;
+  color: black;
+  font-weight: bold;
+
+}
+
+.card-body h3 {
+  padding-top: 32px;
+  margin-left: 25px;
+}
+
+.card-body {
+  background: white;
+  width: 312px;
+  height: 130px;
+  margin-left: 25px;
+  margin-top: -20px;
+  border: 1px solid black;
+}
+
+.card-body p {
+  margin-top: 20px;
+  margin-left: 25px;
+}
+
+.card-body a {
+  margin-top: 20px;
+  margin-left: 25px;
+  text-decoration: none;
+}
+
+.card img {
+  width: 312px;
+  height: 170px;
+  margin-top: 27px;
+  margin-left: 25px;
+  border-radius: 3%;
+}
+
+.maiin {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+
+}
+
+
+.buttone {
+  display: flex;
+  justify-content: center;
+
+}
+
+.btn-btn-primary {
+  background-color: #0077b6;
+  padding: 15px 30px;
+  border-radius: 20px;
+  color: white;
+}
+
+.mountain img {
+  margin-top: 100px;
+  margin-left: 100px;
+  border-radius: 12px;
+  width: 477px;
+  height: 260px;
+}
+
+
+.mountain h2 {
+  display: flex;
+  justify-content: center;
+  margin-top: -230px;
+  margin-left: 200px;
+  color: black;
+  font-size: 28px;
+}
+
+.mountain p {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  margin-left: 360px;
+  color: black;
+  font-size: 18px;
+}
+
+
+.end1 {
+  background: #021a33;
+  color: white;
+  padding: 40px 80px;
+  position: relative;
+}
+
+.end1-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.end1-left h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.end1-left p {
+  margin-top: 10px;
+  color: #8da3b8;
+  font-size: 16px;
+}
+
+.end1-right a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.end1-right a:hover {
+  color: #4db8ff;
+}
+
+.end1-bottom {
+  text-align: center;
+  margin-top: 40px;
+  color: #8da3b8;
+  font-size: 16px;
+}
+
+.end1-top {
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  background: #1da1f2;
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 22px;
+}
+
+/* DESTINATIONS HTML */
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.header-dest {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: white;
+}
+
+.logo-dest {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #1e90ff;
+}
+
+.nav-dest {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-dest a {
+  text-decoration: none;
+  color: #1f2937;
+  font-size: 16px;
+}
+
+.nav-dest a:hover {
+  color: #1e90ff;
+}
+
+
+.hero-dest {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(content/background2.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 30vh;
+  place-items: center;
+  text-align: center;
+  color: white;
+  padding: 4rem 1rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.hero-dest h2 {
+  font-size: 41px;
+  color: white;
+}
+
+.hero-dest p {
+  font-size: 19px;
+  color: white;
+}
+
+
+
+
+
+.buttne-yes-dest {
+  background-color: #1e90ff;
+
+}
+
+.buttne-none-dest:hover {
+  background-color: #1e90ff;
+}
+
+.buttne-none-dest {
+  background-color: #f3f4f6;
+}
+
+
+.dest-b {
+  text-align: center;
+}
+
+.buttne-dest-dest {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+
+}
+
+
+.buttne-dest-dest a {
+  color: black;
+  font-size: 16px;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.img-dest {
+  height: 120px;
+  width: 180px;
+}
+
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+
+/* DESTINATIONS */
+
+.destinations {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px;
+}
+
+.card {
+  position: relative;
+  border-radius: 20px;
+  width: 300px;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+
+}
+
+.card h3 {
+  position: absolute;
+  bottom: 10px;
+  left: 20px;
+  color: white;
+  font-size: 22px;
+  padding-left: 15px;
+}
+
+
+/* TRIP HIGHLIGHTS */
+
+.highlights {
+  padding: 60px;
+}
+
+.trip {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.trip-a {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+
+.trip img {
+  width: 400px;
+  border-radius: 15px;
+}
+
+.text span {
+  display: block;
+  color: #0077cc;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+button {
+  background: #0077cc;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.reverse {
+  flex-direction: row-reverse;
+}
+
+
+.reverse-a {
+  flex-direction: row-reverse;
+  justify-content: center;
+}
+
+/* STORIES */
+
+.stories {
+  padding: 60px;
+  text-align: center;
+}
+
+.story-box {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.story {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 300px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+/* FOOTER */
+
+footer {
+  background: #061c35;
+  color: white;
+  padding: 40px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-right a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+
+
+.end1-bottom-dest {
+  text-align: center;
+  color: #8da3b8;
+  font-size: 16px;
+  background: #061c35;
+}
+
+/* about start */
+
+.reverse-a {
+  flex-direction: row-reverse;
+  justify-content: center;
+}
+
+.about {
+  display: flex;
+  justify-content: center;
+}
+
+
+.about-card {
+  display: flex;
+  justify-content: center;
+  gap: 45px;
+}
+
+.card-a {
+  border: 1px solid black;
+}
+
+.travelerr {
+  text-align: center;
+  padding: 50px 20px;
+  font-family: sans-serif;
+  background-color: #f9fbfd;
+  margin-top: 50px;
+}
+
+.travelerr h2 {
+  color: #1a2a3a;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+.stories {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.story-card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 12px;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.nomadd {
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.author {
+  color: #778899;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+
+
+
+
+
+.team-all {
+  text-align: center;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.team-all h2 {
+  color: #1a2b48;
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.team-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.team-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+}
+
+.image-wrapper {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.team-card h3 {
+  color: #1a2b48;
+  margin: 15px 0 10px 0;
+  font-size: 22px;
+}
+
+.team-card p {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+
+
+
+
+.hero-c {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(content/background3.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 30vh;
+  place-items: center;
+  text-align: center;
+  color: white;
+  padding: 4rem 1rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+
+
+
+
+
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+.title-с {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.cards-с {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.card-с {
+  background: white;
+  width: 230px;
+  padding: 30px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.icon-с {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.card-с h3 {
+  margin: 10px 0 5px;
+}
+
+.card-с p {
+  color: #555;
+  font-size: 14px;
+}
+
+.contact-с {
+  background: #e9e9e9;
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  padding: 60px;
+}
+
+.form-с {
+  width: 400px;
+}
+
+.form-с h2 {
+  margin-bottom: 20px;
+}
+
+.form-с label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.form-с input,
+.form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.form-с textarea {
+  height: 120px;
+  resize: none;
+}
+
+.form-с button {
+  width: 100%;
+  padding: 14px;
+  background: #0d6ea7;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.form-с button:hover {
+  background: #095a87;
+}
+
+.image-с img {
+  width: 420px;
+  border-radius: 12px;
+}
+
+@media (max-width: 800px) {
+  .header {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .maiin {
+    flex-wrap: wrap;
+  }
+
+  .mountain {
+    display: flex;
+    flex-direction: column;
+  }
+
+
+
+  .end1-main {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .destinations {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .trip {
+    flex-direction: column;
+  }
+
+  .stories {
+    flex-direction: column;
+
+  }
+
+.cards-с {
+    flex-direction: column;
+    align-items: center; 
+}
+
+.contact-с {
+    flex-direction: column;
+
+}
+
+textarea {
+  width: 100%;
+}
+
+
+
+}
+
+
+
+textarea {
+  width: 100%;
+}
